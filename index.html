@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Megan &amp; Sungyoung · July 24, 2027</title>
+  <meta name="description" content="Join us to celebrate our wedding. See the day's schedule, the venue, our photos, and RSVP.">
+  <meta property="og:title" content="Megan &amp; Sungyoung are getting married">
+  <meta property="og:description" content="Saturday, July 24, 2027 · Tap to see the details and RSVP.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, nofollow">  <!-- keep this page out of Google -->
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/config.js"></script>
+  <script src="js/store.js"></script>
+</head>
+<body>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" data-bind="couple.brand">Megan &amp; Sungyoung</a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#photos">Photos</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#venue">Venue</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#registry">Registry</a></li>
+        </ul>
+      </nav>
+      <div class="nav__right">
+        <a class="btn btn--primary nav__cta" href="#rsvp">RSVP</a>
+        <button class="nav__menu" aria-expanded="false" aria-controls="menu"><span class="nav__menu-text">Menu</span><span class="nav__menu-icon"></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu" id="menu">
+    <a href="#story" style="--i:0">Our Story</a>
+    <a href="#photos" style="--i:1">Photos</a>
+    <a href="#schedule" style="--i:2">Schedule</a>
+    <a href="#venue" style="--i:3">Venue</a>
+    <a href="#faq" style="--i:4">FAQ</a>
+    <a href="#registry" style="--i:5">Registry</a>
+    <a href="#rsvp" style="--i:6">RSVP</a>
+  </div>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__aura" aria-hidden="true">
+        <span class="blob blob--1"></span><span class="blob blob--2"></span><span class="blob blob--3"></span>
+      </div>
+      <div class="hero__inner wrap--wide">
+        <p class="hero__eyebrow load-in" style="--d:100ms">Together with our families</p>
+        <h1 class="hero__names" aria-label="Megan and Sungyoung">
+          <span class="name" data-split data-bind="couple.one">Megan</span>
+          <span class="pair"><span class="amp grad">&amp;</span><span class="name" data-split data-bind="couple.two">Sungyoung</span></span>
+        </h1>
+        <p class="hero__invite load-in" style="--d:1100ms">invite you to celebrate our wedding</p>
+        <p class="hero__date load-in" style="--d:1250ms" data-bind="dateText">Saturday, July 24, 2027</p>
+        <p class="hero__place load-in" style="--d:1350ms"><span data-bind="timeText">4:00 PM</span> · <span data-bind="venue.name">Campbellsville Country Club</span></p>
+        <div class="hero__ctas load-in" style="--d:1500ms">
+          <a class="btn btn--primary" href="#rsvp">RSVP</a>
+          <button class="link" data-action="calendar" type="button">Add to calendar <span class="chev" aria-hidden="true">›</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Big photo: grows from a card to full screen as you scroll -->
+    <section class="hero-media" aria-label="Our photo">
+      <div class="hero-media__sticky">
+        <div class="hero-media__frame">
+          <div class="photo ph-7">
+            <img decoding="async" class="photo__ambient" src="images/hero-blur.jpg" alt="" aria-hidden="true">
+            <img decoding="async" src="images/hero.jpg" alt="Megan and Sungyoung on the day they got engaged">
+            <span class="photo__label">images/hero.jpg</span>
+          </div>
+          <div class="hero-media__shade"></div>
+          <div class="hero-media__caption">
+            <h2 class="h1">Forever starts here.</h2>
+            <p data-bind="dateDots">07 · 24 · 2027</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT ===================== -->
+    <section class="statement">
+      <div class="wrap">
+        <p class="statement__text" data-words>
+          We met by chance, laughed until it hurt, and somewhere along the way became each other's home.
+          On <span class="key">July 24, 2027,</span> we're making it official, and it wouldn't feel right without you.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== COUNTDOWN ===================== -->
+    <section class="countdown sage section" aria-label="Countdown" data-nav-dark>
+      <div class="wrap">
+        <span class="dday" data-reveal id="dday">D-220</span>
+        <h2 class="h2" data-reveal style="--d:80ms">Counting down to<br><span class="grad" data-bind="dateText">Saturday, July 24, 2027</span></h2>
+        <div class="countdown__grid" data-reveal style="--d:160ms">
+          <div class="unit"><span class="unit__num" data-unit="d">000</span><span class="unit__label" data-unit-label="d">days</span></div>
+          <div class="unit"><span class="unit__num" data-unit="h">00</span><span class="unit__label">hours</span></div>
+          <div class="unit"><span class="unit__num" data-unit="m">00</span><span class="unit__label">minutes</span></div>
+          <div class="unit"><span class="unit__num" data-unit="s">00</span><span class="unit__label">seconds</span></div>
+        </div>
+        <div data-reveal style="--d:240ms">
+          <button class="btn btn--light" data-action="calendar" type="button">Add to calendar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OUR STORY ===================== -->
+    <section class="story section" id="story">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Our story</p>
+          <h2 class="h1" data-reveal style="--d:80ms">How it all began.</h2>
+        </header>
+        <div class="story__grid">
+          <div class="story__stage" data-reveal="scale">
+            <div class="photo ph-1 is-active"><img decoding="async" src="images/story-1.jpg" alt="Megan and Sungyoung, March 2026" loading="lazy"><span class="photo__label">images/story-1.jpg</span></div>
+            <div class="photo ph-4"><img decoding="async" src="images/story-2.jpg" alt="Megan and Sungyoung at the Golden Gate Bridge, June 2026" loading="lazy"><span class="photo__label">images/story-2.jpg</span></div>
+            <div class="photo ph-2"><img decoding="async" src="images/story-3.jpg" alt="Megan showing her engagement ring" loading="lazy"><span class="photo__label">images/story-3.jpg</span></div>
+            <div class="photo ph-6"><img decoding="async" src="images/story-4.jpg" alt="Megan and Sungyoung by the ocean, November 2026" loading="lazy"><span class="photo__label">images/story-4.jpg</span></div>
+            <div class="story__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="story__chapters">
+            <article class="story__chapter is-active">
+              <p class="story__year grad">2019</p>
+              <h3 class="h2">The first hello.</h3>
+              <p class="lead">A friend's birthday dinner. One seat left, right next to each other. We talked until the restaurant closed.</p>
+            </article>
+            <article class="story__chapter">
+              <p class="story__year grad">2021</p>
+              <h3 class="h2">The first adventure.</h3>
+              <p class="lead">A road trip, a broken GPS, and one song on repeat. We got completely lost and didn't mind at all.</p>
+            </article>
+            <article class="story__chapter">
+              <p class="story__year grad">2026</p>
+              <h3 class="h2">The question.</h3>
+              <p class="lead">A winter walk in the woods, a shaky hand, and the easiest answer in the world: yes.</p>
+            </article>
+            <article class="story__chapter">
+              <p class="story__year grad">2027</p>
+              <h3 class="h2">Forever, with you there.</h3>
+              <p class="lead">Now we're ready for our next chapter, surrounded by the people we love most.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PHOTOS ===================== -->
+    <section class="gallery section bg-2" id="photos">
+      <header class="section-head wrap">
+        <p class="eyebrow" data-reveal>Photos</p>
+        <h2 class="h1" data-reveal style="--d:80ms">Moments we love.</h2>
+        <p class="lead" data-reveal style="--d:160ms">Our year together. Tap any photo to see it big, and use the arrows to see more.</p>
+      </header>
+      <div class="carousel" aria-label="Photo gallery">
+        <button class="card card--wide" data-reveal style="--d:0ms"><span class="card__cap">February 2026</span><span class="photo"><img decoding="async" src="images/gallery-01.jpg" alt="Megan and Sungyoung, February 2026" loading="lazy"></span></button>
+        <button class="card card--wide" data-reveal style="--d:80ms"><span class="card__cap">March 2026</span><span class="photo"><img decoding="async" src="images/gallery-02.jpg" alt="Megan and Sungyoung, March 2026" loading="lazy"></span></button>
+        <button class="card card--wide" data-reveal style="--d:160ms"><span class="photo"><img decoding="async" src="images/gallery-03.jpg" alt="Megan and Sungyoung, March 2026" loading="lazy"></span></button>
+        <button class="card" data-reveal style="--d:240ms"><span class="card__cap">April 2026</span><span class="photo"><img decoding="async" src="images/gallery-04.jpg" alt="Megan and Sungyoung, April 2026" loading="lazy"></span></button>
+        <button class="card card--wide" data-reveal style="--d:320ms"><span class="card__cap">June 2026</span><span class="photo"><img decoding="async" src="images/gallery-05.jpg" alt="Megan and Sungyoung, June 2026" loading="lazy"></span></button>
+        <button class="card card--wide"><span class="photo"><img decoding="async" src="images/gallery-06.jpg" alt="Megan and Sungyoung, June 2026" loading="lazy"></span></button>
+        <button class="card card--wide"><span class="photo"><img decoding="async" src="images/gallery-07.jpg" alt="Megan and Sungyoung, June 2026" loading="lazy"></span></button>
+        <button class="card card--wide"><span class="card__cap">November 2026</span><span class="photo"><img decoding="async" src="images/gallery-08.jpg" alt="Megan and Sungyoung, November 2026" loading="lazy"></span></button>
+        <button class="card card--wide"><span class="photo"><img decoding="async" src="images/gallery-09.jpg" alt="Megan and Sungyoung, November 2026" loading="lazy"></span></button>
+        <button class="card"><span class="photo"><img decoding="async" src="images/gallery-10.jpg" alt="Megan and Sungyoung, November 2026" loading="lazy"></span></button>
+        <button class="card card--wide"><span class="photo"><img decoding="async" src="images/gallery-11.jpg" alt="Megan and Sungyoung, November 2026" loading="lazy"></span></button>
+        <button class="card card--wide"><span class="photo"><img decoding="async" src="images/gallery-12.jpg" alt="Megan and Sungyoung, November 2026" loading="lazy"></span></button>
+        <button class="card"><span class="photo"><img decoding="async" src="images/gallery-13.jpg" alt="Megan and Sungyoung, November 2026" loading="lazy"></span></button>
+      </div>
+      <div class="paddles">
+        <button class="paddle paddle--prev" aria-label="Previous photos" type="button">
+          <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="paddle paddle--next" aria-label="Next photos" type="button">
+          <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================== SCHEDULE ===================== -->
+    <section class="schedule section" id="schedule">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Schedule</p>
+          <h2 class="h1" data-reveal style="--d:80ms">The day, hour by hour.</h2>
+          <p class="lead" data-reveal style="--d:160ms" data-bind="dateText">Saturday, July 24, 2027</p>
+        </header>
+        <div class="timeline">
+          <span class="timeline__fill" aria-hidden="true"></span>
+          <ol>
+          <li data-reveal><span class="tl-time">3:30 PM</span><span class="tl-dot"></span><h3 class="tl-title">Guests arrive</h3><p class="tl-text">Find your seat, grab a cold drink, say hello.</p></li>
+          <li data-reveal><span class="tl-time">4:00 PM</span><span class="tl-dot"></span><h3 class="tl-title">Ceremony</h3><p class="tl-text">On the garden lawn. Short, sweet, and probably a few tears.</p></li>
+          <li data-reveal><span class="tl-time">4:45 PM</span><span class="tl-dot"></span><h3 class="tl-title">Cocktail hour</h3><p class="tl-text">Drinks and snacks on the terrace while we take photos.</p></li>
+          <li data-reveal><span class="tl-time">6:00 PM</span><span class="tl-dot"></span><h3 class="tl-title">Dinner &amp; toasts</h3><p class="tl-text">A long table, good food, and stories from our favorite people.</p></li>
+          <li data-reveal><span class="tl-time">7:30 PM</span><span class="tl-dot"></span><h3 class="tl-title">First dance</h3><p class="tl-text">Then the dance floor is all yours.</p></li>
+          <li data-reveal><span class="tl-time">10:00 PM</span><span class="tl-dot"></span><h3 class="tl-title">Send-off</h3><p class="tl-text">Sparklers on the front steps. Thank you for celebrating with us.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VENUE ===================== -->
+    <section class="venue section bg-2" id="venue">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Venue</p>
+          <h2 class="h1" data-reveal style="--d:80ms">Where to find us.</h2>
+          <p class="lead" data-reveal style="--d:160ms">A peaceful golf club in Campbellsville, Kentucky, with quiet ponds, tall old trees and wide green lawns.</p>
+        </header>
+
+        <!-- Photos of the venue (from the club's website, credited below) -->
+        <div class="venue-photos" data-reveal="scale">
+          <div class="photo venue-photos__big"><img decoding="async" src="images/venue-1.jpg" alt="A pond at Campbellsville Country Club reflecting the trees and sky" loading="lazy"></div>
+          <div class="photo"><img decoding="async" src="images/venue-2.jpg" alt="The fountain on the pond at Campbellsville Country Club" loading="lazy"></div>
+          <div class="photo"><img decoding="async" src="images/venue-3.jpg" alt="A tree-lined path at Campbellsville Country Club" loading="lazy"></div>
+          <div class="photo venue-photos__wide"><img decoding="async" src="images/venue-4.jpg" alt="Pink trees in bloom on the lawn at Campbellsville Country Club" loading="lazy"></div>
+        </div>
+        <p class="venue-credit">Photos: Campbellsville Country Club</p>
+
+        <div class="venue-card" data-reveal="scale">
+          <div class="venue-card__info">
+            <h3 class="venue-name" data-bind="venue.name">Campbellsville Country Club</h3>
+            <p class="venue-addr"><span class="venue-addr__street">3064 Hodgenville Rd</span><span class="venue-addr__city">Campbellsville, KY 42718</span></p>
+            <p class="venue-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg>
+              <span><span data-bind="timeText">4:00 PM</span> · <span data-bind="venue.note">Ceremony and reception are in the same place.</span></span>
+            </p>
+            <div class="venue-actions">
+              <a class="btn btn--primary" data-map="google" target="_blank" rel="noopener">Get directions</a>
+              <a class="btn btn--ghost" data-map="apple" target="_blank" rel="noopener">Open in Apple Maps</a>
+              <button class="btn btn--ghost" data-copy="address" type="button">Copy address</button>
+            </div>
+          </div>
+          <div class="venue-map">
+            <!-- Real map (Google Maps). The address comes from js/config.js -->
+            <iframe title="Map showing Campbellsville Country Club" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <div class="tiles">
+          <div class="tile" data-reveal style="--d:0ms">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="6"/><path d="M13 22V10h4.5a3.5 3.5 0 010 7H13" stroke-linecap="round"/></svg>
+            <h3>Parking</h3>
+            <p>Free parking right at the venue. Staff will guide you when you arrive.</p>
+          </div>
+          <div class="tile" data-reveal style="--d:100ms">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6.5 18l2.3-6.2A2.5 2.5 0 0111.1 10h9.8a2.5 2.5 0 012.3 1.8l2.3 6.2"/><rect x="4.5" y="18" width="23" height="7" rx="2.5"/><path d="M8.5 25v2.5M23.5 25v2.5"/><circle cx="10" cy="21.5" r="1.2" fill="currentColor"/><circle cx="22" cy="21.5" r="1.2" fill="currentColor"/></svg>
+            <h3>Getting there</h3>
+            <p>The closest airports are Louisville (SDF) and Lexington (LEX), each about 1½ hours away by car. A rental car is the easiest way to get here.</p>
+          </div>
+          <div class="tile" data-reveal style="--d:200ms">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 25V9M4 18h24v7M28 18v-3a4 4 0 00-4-4H14v7" stroke-linecap="round"/><circle cx="9" cy="14" r="2.5"/></svg>
+            <h3>Where to stay</h3>
+            <p>We've saved rooms at a hotel nearby. Mention our names for the group rate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>FAQ</p>
+          <h2 class="h1" data-reveal style="--d:80ms">Good to know.</h2>
+        </header>
+        <div class="faq" data-reveal>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">What should I wear?<span class="faq__icon" aria-hidden="true"></span></button>
+            <div class="collapse"><div class="collapse__inner"><p class="faq__a">Garden formal. Think summer suits and light dresses. The ceremony is on grass, so flats or block heels are a good idea.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Can I bring a plus-one?<span class="faq__icon" aria-hidden="true"></span></button>
+            <div class="collapse"><div class="collapse__inner"><p class="faq__a">Your invitation says how many seats we've saved for you. If you're not sure, just send us a message.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Are kids welcome?<span class="faq__icon" aria-hidden="true"></span></button>
+            <div class="collapse"><div class="collapse__inner"><p class="faq__a">Yes! Please add them to your RSVP so we can plan their seats and meals.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">When do I need to reply?<span class="faq__icon" aria-hidden="true"></span></button>
+            <div class="collapse"><div class="collapse__inner"><p class="faq__a">Please RSVP by <span data-bind="rsvpBy">June 1, 2027</span>. You can change your reply any time before then.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Is the venue accessible?<span class="faq__icon" aria-hidden="true"></span></button>
+            <div class="collapse"><div class="collapse__inner"><p class="faq__a">Yes. Every area has step-free access. Tell us in your RSVP if you need anything at all.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">What about gifts?<span class="faq__icon" aria-hidden="true"></span></button>
+            <div class="collapse"><div class="collapse__inner"><p class="faq__a">Having you there is the best gift. If you'd like to give something, our <a href="#registry">registry</a> has a few ideas. There will also be a card box at the reception.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RSVP ===================== -->
+    <section class="rsvp section bg-2" id="rsvp">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>RSVP</p>
+          <h2 class="h1" data-reveal style="--d:80ms">Will you join us?</h2>
+          <p class="lead" data-reveal style="--d:160ms">Please reply by <span data-bind="rsvpBy">June 1, 2027</span>.</p>
+        </header>
+
+        <form class="rsvp-card" id="rsvp-form" novalidate data-reveal="scale" style="--d:200ms">
+          <!-- Step 1: the form -->
+          <div class="rsvp-step rsvp-form-step">
+            <fieldset class="choice" id="choice">
+              <legend class="sr-only">Will you be there?</legend>
+              <label class="choice__opt">
+                <input type="radio" name="attending" value="yes">
+                <span class="choice__box">
+                  <span class="choice__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                  <span class="choice__title">Going</span>
+                  <span class="choice__sub">Count me in</span>
+                </span>
+              </label>
+              <label class="choice__opt">
+                <input type="radio" name="attending" value="no">
+                <span class="choice__box">
+                  <span class="choice__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0112 7.3a4.3 4.3 0 017.5 2.5C19.5 15.4 12 20 12 20z"/></svg></span>
+                  <span class="choice__title">Can't go</span>
+                  <span class="choice__sub">Sending love</span>
+                </span>
+              </label>
+            </fieldset>
+            <p class="choice__error" id="choice-error" hidden>Please choose Going or Can't go.</p>
+
+            <div class="collapse rsvp-more">
+              <div class="collapse__inner">
+                <div class="field" id="field-name">
+                  <label for="f-name">Your full name</label>
+                  <input id="f-name" name="fullname" type="text" placeholder=" " autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="f-contact">Email or phone (optional)</label>
+                  <input id="f-contact" name="contact" type="text" placeholder=" " autocomplete="email">
+                </div>
+
+                <div class="collapse rsvp-going">
+                  <div class="collapse__inner">
+                    <div class="party">
+                      <div class="party__label"><strong>How many people in total?</strong><span>Including you</span></div>
+                      <div class="stepper">
+                        <button type="button" data-delta="-1" aria-label="Fewer people">
+                          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                        </button>
+                        <output id="party-count" aria-live="polite">1</output>
+                        <button type="button" data-delta="1" aria-label="More people">
+                          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M7 2v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                        </button>
+                      </div>
+                    </div>
+                    <div id="guest-rows"></div>
+                    <div class="field">
+                      <label for="f-diet">Allergies or diet needs (optional)</label>
+                      <input id="f-diet" name="dietary" type="text" placeholder=" " autocomplete="off">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="f-msg">A note for us (optional)</label>
+                  <textarea id="f-msg" name="message" rows="3" placeholder=" "></textarea>
+                </div>
+
+                <button class="btn btn--primary btn--block rsvp-submit" type="submit">Send RSVP</button>
+                <p class="form-error" role="alert" hidden></p>
+                <p class="form-note">You can change your reply any time before <span data-bind="rsvpBy">June 1, 2027</span>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: thank-you -->
+          <div class="rsvp-step rsvp-done" hidden aria-live="polite">
+            <svg class="done-icon" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <linearGradient id="loveStroke" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2c3b58"/><stop offset=".5" stop-color="#9cb386"/><stop offset="1" stop-color="#4a5e85"/>
+                </linearGradient>
+              </defs>
+              <circle class="ring" cx="50" cy="50" r="44"/>
+              <path class="mark" d="M31 51l13 13 26-28"/>
+            </svg>
+            <h3 class="h2 done-title">Thank you!</h3>
+            <p class="lead done-text"></p>
+            <div class="done-summary" hidden></div>
+            <div class="done-actions">
+              <button class="btn btn--primary" type="button" data-action="calendar">Add to calendar</button>
+              <button class="btn btn--ghost" type="button" data-action="edit">Change my reply</button>
+            </div>
+            <a class="link done-registry" href="#registry">See our registry <span class="chev" aria-hidden="true">›</span></a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== REGISTRY ===================== -->
+    <section class="registry section" id="registry">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Registry</p>
+          <h2 class="h1" data-reveal style="--d:80ms">Your presence is our present.</h2>
+          <p class="lead" data-reveal style="--d:160ms">Truly, having you there is all we want. If you'd like to give something more, here are a few ideas.</p>
+        </header>
+        <!-- Cards are made from the list in js/config.js (registry.items) -->
+        <div class="gifts"></div>
+        <p class="gifts__note" data-reveal>Would you rather keep it simple? There will be a card box at the reception.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__mono" data-bind="couple.brand">Megan &amp; Sungyoung</div>
+    <p class="footer__full" data-bind="couple.fullNames">Megan Gullett &amp; Sungyoung Moon</p>
+    <p class="footer__date" data-bind="dateDots">07 · 24 · 2027</p>
+    <p class="footer__love">Made with love for our favorite people.</p>
+  </footer>
+
+  <!-- Floating RSVP pill -->
+  <div class="float-rsvp" aria-hidden="true">
+    <span class="float-rsvp__text"><strong data-bind="dateShort">July 24, 2027</strong><span>Reply by <span data-bind="rsvpByShort">June 1</span></span></span>
+    <a class="btn btn--primary btn--sm" href="#rsvp" tabindex="-1">RSVP</a>
+  </div>
+
+  <!-- Photo viewer -->
+  <div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lightbox__stage"></div>
+    <button class="lightbox__btn lightbox__close" aria-label="Close" type="button">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__prev" aria-label="Previous photo" type="button">
+      <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__next" aria-label="Next photo" type="button">
+      <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="lightbox__count"></div>
+  </div>
+
+  <!-- House fund panel: our own fund, no fees (Venmo / Zelle). Details come from js/config.js -->
+  <div class="sheet" id="fund" hidden role="dialog" aria-modal="true" aria-labelledby="fund-title">
+    <div class="sheet__backdrop" data-close></div>
+    <div class="sheet__panel">
+      <button class="sheet__close" type="button" aria-label="Close" data-close>
+        <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <svg class="sheet__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M4.5 14.5L16 5l11.5 9.5"/><path d="M8 12v14h16V12"/><path d="M13 26v-7h6v7"/></svg>
+      <h3 class="h3 sheet__title" id="fund-title">House fund</h3>
+      <p class="sheet__text">Help us save for our first house together. Thank you for being part of our new beginning.</p>
+      <div class="pay">
+        <div class="pay__row" data-pay="venmo">
+          <span class="pay__badge pay__badge--venmo" aria-hidden="true">V</span>
+          <span class="pay__info"><strong>Venmo</strong><span class="pay__id">Coming soon</span></span>
+          <a class="btn btn--primary btn--sm pay__go" target="_blank" rel="noopener">Open Venmo
+            <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="pay__row" data-pay="zelle">
+          <span class="pay__badge pay__badge--zelle" aria-hidden="true">Z</span>
+          <span class="pay__info"><strong>Zelle</strong><span class="pay__id">Coming soon</span></span>
+          <button class="btn btn--ghost btn--sm pay__copy" type="button">Copy</button>
+          <div class="pay__qr" hidden>
+            <button class="pay__qr-toggle" type="button" aria-expanded="false">Show QR code</button>
+            <div class="collapse"><div class="collapse__inner">
+              <div class="pay__qr-body">
+                <img decoding="async" class="pay__qr-img" alt="Zelle QR code" width="150" height="150">
+                <p class="pay__qr-text">Scan with your bank's app: open Zelle and choose the QR code option.</p>
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <ul class="sheet__notes">
+        <li>No fees when you pay from a bank account or debit card.</li>
+        <li>Zelle: open your bank's app, choose Zelle, and send to the email or phone above.</li>
+        <li>Venmo payments can be public. You can set yours to private.</li>
+        <li>Outside the US? A card at the reception is perfect.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
